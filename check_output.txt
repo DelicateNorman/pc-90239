@@ -1,0 +1,30 @@
+parity 0 shape 0 /100: certified 21
+parity 0 shape 20 /100: certified 21
+parity 0 shape 30 /100: certified 21
+parity 0 shape 45 /100: certified 21
+parity 0 shape 62 /100: certified 21
+parity 0 shape 80 /100: certified 21
+parity 1 shape 0 /100: certified 21
+parity 1 shape 50 /100: certified 21
+parity 1 shape 80 /100: certified 21
+all field intervals and shapes certified through 40
+square torsion [0.0736713532815138156 +/- 3.61e-20]
+derivative on 6.5 8.0 greater than 0.008
+derivative on 8.0 11.0 greater than 0.008
+derivative on 11.0 15.0 greater than 0.008
+derivative on 15.0 23.0 greater than 0.008
+minimizer between 5.841700 and 5.841701
+minimum between 1.589945 and 1.589947
+direct quadrature, matrices 189 least margin 0.0089800
+spurious multiplier 1 rejected at s=.2 B=40
+heat integral 0.07367135328151; strip w=5.8417001211 D=1.5899458190
+24 Gaussian distances match
+unit disk j 0 B=400 exact mode / asymptotic 0.9949746166
+unit disk j 1 B=400 exact mode / asymptotic 0.9899489715
+unit disk j 2 B=400 exact mode / asymptotic 0.9849230606
+unit disk j 3 B=400 exact mode / asymptotic 0.9798968795
+unit disk j 4 B=400 exact mode / asymptotic 0.9748704241
+false unit multiplier rejected: Matrix is not positive definite
+inadequate tail rejected: high modes
+lowered tangent node rejected: tangent
+zero witness rejected: congruence
